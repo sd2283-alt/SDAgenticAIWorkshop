@@ -89,29 +89,29 @@ def draw_E(ax):
                    edgecolor="white", lw=0.8, label=GROUP_LAB[gname], zorder=3)
     r = link[(link["metric"] == "zone_own_pct_structured") & (link["sections"] == "all 19 sections")
              & (link["test"] == "Spearman vs % foci")].iloc[0]
-    ax.text(0.98, 0.42, f"Spearman ρ = {r['stat']:.2f}, p = {r['p']:.1g}\nn = 19 sections", transform=ax.transAxes,
-            ha="right", va="center", fontsize=6.5, color=MUTED)
+    ax.set_title(f"Spearman ρ = {r['stat']:.2f}, p = {r['p']:.1g}, n = 19", fontsize=6.5, color=MUTED, loc="right")
     ax.set_xlabel("% spots in hypoxic foci\n(MES-Hyp ≥ GBM 95th pct.)"); ax.set_ylabel("% spots structured")
     ax.set_xlim(-0.5, 15); ax.set_ylim(-3, 100); ax.grid(color=GRID, lw=0.6); ax.set_axisbelow(True)
     ax.legend(frameon=False, fontsize=6.5, loc="upper left")
 
 
-fig = plt.figure(figsize=(7.2, 5.0), dpi=300)
-gs = fig.add_gridspec(2, 6, height_ratios=[1, 1], hspace=0.65, wspace=1.6,
-                      left=0.09, right=0.98, top=0.95, bottom=0.12)
-axA = fig.add_subplot(gs[0, 0:3]); axB = fig.add_subplot(gs[0, 3:6])
-axC = fig.add_subplot(gs[1, 0:2]); axD = fig.add_subplot(gs[1, 2:4]); axE = fig.add_subplot(gs[1, 4:6])
-for ax, fn, s in [(axA, draw_A, "A"), (axB, draw_B, "B"), (axC, draw_C, "C"), (axD, draw_D, "D"), (axE, draw_E, "E")]:
-    fn(ax)
-    ax.text(-0.28 if s in "CDE" else -0.17, 1.04, s, transform=ax.transAxes, fontsize=11, fontweight="bold")
-fig.savefig(FIG / "section2.png", dpi=300, facecolor="white")
-plt.close(fig)
-
-for name, fn, size in [("A_dist_coherence", draw_A, (3.4, 2.4)), ("B_dist_structured", draw_B, (3.4, 2.4)),
-                       ("C_group_structured", draw_C, (2.2, 2.4)), ("D_group_coherence", draw_D, (2.2, 2.4)),
-                       ("E_hypoxia_link", draw_E, (2.6, 2.4))]:
-    fig, ax = plt.subplots(figsize=size, dpi=300)
-    fn(ax)
-    fig.savefig(FIG / f"section2_{name}.png", dpi=300, bbox_inches="tight", facecolor="white")
+if __name__ == "__main__":  # importable by 24_figure_page.py
+    fig = plt.figure(figsize=(7.2, 5.0), dpi=300)
+    gs = fig.add_gridspec(2, 6, height_ratios=[1, 1], hspace=0.65, wspace=1.6,
+                          left=0.09, right=0.98, top=0.95, bottom=0.12)
+    axA = fig.add_subplot(gs[0, 0:3]); axB = fig.add_subplot(gs[0, 3:6])
+    axC = fig.add_subplot(gs[1, 0:2]); axD = fig.add_subplot(gs[1, 2:4]); axE = fig.add_subplot(gs[1, 4:6])
+    for ax, fn, s in [(axA, draw_A, "A"), (axB, draw_B, "B"), (axC, draw_C, "C"), (axD, draw_D, "D"), (axE, draw_E, "E")]:
+        fn(ax)
+        ax.text(-0.28 if s in "CDE" else -0.17, 1.04, s, transform=ax.transAxes, fontsize=11, fontweight="bold")
+    fig.savefig(FIG / "section2.png", dpi=300, facecolor="white")
     plt.close(fig)
-print("wrote", sorted(p.name for p in FIG.glob("section2*.png")))
+
+    for name, fn, size in [("A_dist_coherence", draw_A, (3.4, 2.4)), ("B_dist_structured", draw_B, (3.4, 2.4)),
+                           ("C_group_structured", draw_C, (2.2, 2.4)), ("D_group_coherence", draw_D, (2.2, 2.4)),
+                           ("E_hypoxia_link", draw_E, (2.6, 2.4))]:
+        fig, ax = plt.subplots(figsize=size, dpi=300)
+        fn(ax)
+        fig.savefig(FIG / f"section2_{name}.png", dpi=300, bbox_inches="tight", facecolor="white")
+        plt.close(fig)
+    print("wrote", sorted(p.name for p in FIG.glob("section2*.png")))

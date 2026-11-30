@@ -44,7 +44,22 @@ python scripts/20_hypoxia_distance.py           # Section 2A -> results/section2
 python scripts/21_gbm_vs_idhm.py                # Section 2B -> results/section2B_*.csv
 python scripts/22_robustness.py                 # optional robustness -> results/section2_robustness.csv
 python scripts/23_section2_figures.py           # Section 2 figures -> figures/section2*.png
+python scripts/24_figure_page.py                # the report's single figure page -> figures/figure_page.png
+python scripts/90_session_info.py               # software versions -> results/sessionInfo.txt
+python scripts/30_build_report.py               # report -> report/report.{md,html,pdf} (checks: exactly 5 pages)
+python scripts/31_make_notebook.py              # executes notebooks/analysis.ipynb (Python kernel)
 ```
+
+The analysis after the downloads takes about 2.5 minutes on 2 cores, and reruns are byte-identical.
+
+**Outputs.** `report/report.pdf` (5 pages: Section 1 on pages 1-2, Section 2 on pages 3-4, all
+figures on page 5) and `report/report.html` are built from `report/report.md.j2` (text) plus
+`report/report.css`; every number in the report is filled in by `scripts/30_build_report.py`
+from files in `results/`. `notebooks/analysis.ipynb` shows all tables and figures; set
+`RUN_PIPELINE = True` in its first cell to rerun every analysis script from inside the notebook.
+The project brief asked for R Markdown and an R notebook; at the owner's request the whole project
+uses Python instead (scanpy/squidpy, a Jinja/Markdown report rendered with WeasyPrint, a Python
+notebook).
 
 Run `02` before `01`: the Zenodo archive for `GBM_zh1019inf` lacks its `tissue_positions` file, and
 `01` takes it from the authors' inputs (if you ran `01` first, run it again after `02`). Nothing

@@ -111,3 +111,24 @@ reruns are byte-identical.
 quantiles 0.3 / 0.4 / 0.5, pooled GBM % structured ranges 27.2-63.5% (it is set mainly by the quantile;
 the paper setting gives 47.6%), per-section ranks stay stable (Spearman 0.82-0.96 vs. the paper
 setting), and GBM > IDHm in all 9 settings (p = 0.017-0.039).
+
+## Step 3: report, notebook, session info (Nov 30, 2026)
+
+| Script | What it does | Wall time |
+|---|---|---|
+| `24_figure_page.py` | Redraws all 10 panels (A-J) on one page-sized canvas from the drawing functions of 11 and 23 (those scripts now guard their file output with `__main__`; their figures are unchanged) | 2 s |
+| `90_session_info.py` | `results/sessionInfo.txt` (Python equivalent of `sessionInfo()`) | 1 s |
+| `30_build_report.py` | Fills `report/report.md.j2` with numbers read from `results/`, renders HTML and PDF (WeasyPrint 70.0), and checks the PDF: exactly 5 pages, Section 1 starting on page 1, Section 2 on page 3, figures on page 5 | 4 s |
+| `31_make_notebook.py` | Writes and executes `notebooks/analysis.ipynb` (Python 3 kernel; 0 error outputs) | 2 s |
+
+- No pandoc, Quarto, LaTeX or Chrome in the Codespace; WeasyPrint uses the system Pango already present.
+  Only DejaVu fonts are installed, so the report uses DejaVu Serif/Sans.
+- Layout iterations: (1) 8.6 pt text left pages 2 and 4 half empty and the reference list unrendered;
+  fixed with 9.6 pt text, Markdown inside the reference block, and a Table 2 listing every 2A
+  configuration. (2) A 7.2-inch figure pushed the last caption onto a sixth page (the page check failed
+  as intended); 7.0 inches fits. (3) Figure page: clipped panel letters and overlapping titles fixed.
+- One hard-coded number (60,189 spots) was caught in review and replaced with a value read from
+  `results/section1_zone_summary.csv`; the paper's quoted values (48%, 39/22/8/6%, ANOVA p values) are
+  also read from results files where 10_spatial_coherence.py stored them.
+- End-to-end rerun of scripts 03-30 (data already downloaded): 146 s; all results, figures and the
+  report were byte-identical to the previous run.

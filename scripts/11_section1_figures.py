@@ -114,29 +114,30 @@ def draw_E(ax):
     ax.set_xlim(0, 1); ax.grid(axis="x", color=GRID, lw=0.6); ax.set_axisbelow(True)
 
 
-# ---- composite ----------------------------------------------------------------------------
-fig = plt.figure(figsize=(7.2, 7.0), dpi=300)
-gs = fig.add_gridspec(2, 3, height_ratios=[1, 1], hspace=0.22, wspace=0.12,
-                      left=0.03, right=0.76, top=0.97, bottom=0.36)
-axA = [fig.add_subplot(gs[0, i]) for i in range(3)]
-axB = [fig.add_subplot(gs[1, i]) for i in range(3)]
-gs2 = fig.add_gridspec(1, 3, left=0.12, right=0.97, top=0.29, bottom=0.08, wspace=0.95,
-                       width_ratios=[1.0, 0.8, 1.0])
-axC, axD, axE = (fig.add_subplot(gs2[0, i]) for i in range(3))
-draw_A(axA); draw_B(axB); draw_C(axC); draw_D(axD); draw_E(axE)
-for ax, s in [(axA[0], "A"), (axB[0], "B")]:
-    panel_label(ax, s)
-for ax, s in [(axC, "C"), (axD, "D"), (axE, "E")]:
-    ax.text(-0.45 if s != "D" else -0.35, 1.13, s, transform=ax.transAxes, fontsize=11, fontweight="bold")
-fig.savefig(FIG / "section1.png", dpi=300, facecolor="white")
-plt.close(fig)
-
-# ---- individual panels (for the final figure page) ------------------------------------------
-for name, fn, size, n in [("A_labels", draw_A, (7, 2.4), 3), ("B_zones", draw_B, (7, 2.4), 3),
-                          ("C_null", draw_C, (3, 3.2), 1), ("D_vs_authors", draw_D, (2.8, 2.8), 1),
-                          ("E_mp", draw_E, (3.2, 2.8), 1)]:
-    fig, axs = plt.subplots(1, n, figsize=size, dpi=300)
-    fn(list(np.atleast_1d(axs)) if n > 1 else axs)
-    fig.savefig(FIG / f"section1_{name}.png", dpi=300, bbox_inches="tight", facecolor="white")
+if __name__ == "__main__":  # importable by 24_figure_page.py
+    # ---- composite ----------------------------------------------------------------------------
+    fig = plt.figure(figsize=(7.2, 7.0), dpi=300)
+    gs = fig.add_gridspec(2, 3, height_ratios=[1, 1], hspace=0.22, wspace=0.12,
+                          left=0.03, right=0.76, top=0.97, bottom=0.36)
+    axA = [fig.add_subplot(gs[0, i]) for i in range(3)]
+    axB = [fig.add_subplot(gs[1, i]) for i in range(3)]
+    gs2 = fig.add_gridspec(1, 3, left=0.12, right=0.97, top=0.29, bottom=0.08, wspace=0.95,
+                           width_ratios=[1.0, 0.8, 1.0])
+    axC, axD, axE = (fig.add_subplot(gs2[0, i]) for i in range(3))
+    draw_A(axA); draw_B(axB); draw_C(axC); draw_D(axD); draw_E(axE)
+    for ax, s in [(axA[0], "A"), (axB[0], "B")]:
+        panel_label(ax, s)
+    for ax, s in [(axC, "C"), (axD, "D"), (axE, "E")]:
+        ax.text(-0.45 if s != "D" else -0.35, 1.13, s, transform=ax.transAxes, fontsize=11, fontweight="bold")
+    fig.savefig(FIG / "section1.png", dpi=300, facecolor="white")
     plt.close(fig)
-print("wrote", sorted(p.name for p in FIG.glob("section1*.png")))
+
+    # ---- individual panels (for the final figure page) ------------------------------------------
+    for name, fn, size, n in [("A_labels", draw_A, (7, 2.4), 3), ("B_zones", draw_B, (7, 2.4), 3),
+                              ("C_null", draw_C, (3, 3.2), 1), ("D_vs_authors", draw_D, (2.8, 2.8), 1),
+                              ("E_mp", draw_E, (3.2, 2.8), 1)]:
+        fig, axs = plt.subplots(1, n, figsize=size, dpi=300)
+        fn(list(np.atleast_1d(axs)) if n > 1 else axs)
+        fig.savefig(FIG / f"section1_{name}.png", dpi=300, bbox_inches="tight", facecolor="white")
+        plt.close(fig)
+    print("wrote", sorted(p.name for p in FIG.glob("section1*.png")))
