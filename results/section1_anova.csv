@@ -1,0 +1,9 @@
+labels,excludes_MESHyp_ProlifMetab,term,df,F,p,n_obs,paper_p
+authors,False,sample,12,4.322,4.73e-05,92,3e-06
+authors,False,state (MP),12,6.436,1.885e-07,92,0.23
+authors,True,sample,12,5.113,1.026e-05,80,3e-06
+authors,True,state (MP),10,1.509,0.1599,80,0.23
+independent,False,sample,12,5.284,2.946e-06,95,3e-06
+independent,False,state (MP),12,5.805,7.449e-07,95,0.23
+independent,True,sample,12,6.06,7.061e-07,85,3e-06
+independent,True,state (MP),10,1.616,0.1231,85,0.23

@@ -36,6 +36,10 @@ pip install -r requirements.txt                 # adds scanpy, squidpy, gdown
 bash scripts/02_get_authors_inputs.sh           # authors' Inputs.zip (6.1 GB, Google Drive) -> data/authors_inputs/
 INCLUDE_IDHM=1 bash scripts/01_download_data.sh # 13 GBM + 6 IDH-mutant Visium samples, md5-checked -> data/visium/
 python scripts/03_check_load.py                 # load check -> results/sample_summary.csv
+python scripts/04_convert_authors_inputs.py     # authors' .rds -> CSV (pure Python, no R)
+python scripts/05_score_metaprograms.py         # independent MP scores/labels -> results/mp_scores.csv.gz
+python scripts/10_spatial_coherence.py          # Section 1 -> results/section1_*.csv
+python scripts/11_section1_figures.py           # Section 1 figures -> figures/section1*.png
 ```
 
 Run `02` before `01`: the Zenodo archive for `GBM_zh1019inf` lacks its `tissue_positions` file, and
