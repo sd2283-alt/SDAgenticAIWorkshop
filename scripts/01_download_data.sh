@@ -54,10 +54,19 @@ for archive in GBM_* IDHm_*; do
   pick() { find "$tmp" -type f -name "*$1" ! -name '._*' | head -1; }
   h5=$(pick filtered_feature_bc_matrix.h5)
   pos=$(pick tissue_positions_list.csv); [[ -z "$pos" ]] && pos=$(pick tissue_positions.csv)
+  if [[ -z "$pos" ]]; then
+    # GBM_zh1019inf.zip on Zenodo ships no tissue_positions file. Fall back to the authors' copy
+    # from Inputs.zip (scripts/02_get_authors_inputs.sh extracts it); same h5 file size, same sample.
+    pos=$(find "$ROOT/data/authors_inputs" -ipath "*/GBM_data/${sample#*_}/outs/spatial/tissue_positions_list.csv" 2>/dev/null | head -1)
+    [[ -n "$pos" ]] && echo "   $sample: tissue positions taken from authors' Inputs.zip"
+  fi
   sf=$(pick scalefactors_json.json)
   lo=$(pick tissue_lowres_image.png)
   hi=$(pick tissue_hires_image.png)
-  [[ -z "$h5" || -z "$pos" || -z "$sf" || -z "$lo" ]] && { echo "   !! $sample: missing a file, check $tmp"; continue; }
+  if [[ -z "$h5" || -z "$pos" || -z "$sf" || -z "$lo" ]]; then
+    echo "   !! $sample: missing a file (positions? run scripts/02_get_authors_inputs.sh, then rerun this)"
+    rm -rf "$tmp" "$OUT/$sample"; continue
+  fi
   cp "$h5"  "$dest/filtered_feature_bc_matrix.h5"
   cp "$pos" "$dest/spatial/$(basename "$pos" | sed 's/^.*tissue_positions/tissue_positions/')"
   cp "$sf"  "$dest/spatial/scalefactors_json.json"

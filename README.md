@@ -26,3 +26,18 @@ itself: you cannot push to it.
 
 Draft. The dev container was test-built on Nov 16, 2026, and all four agent CLIs installed.
 `requirements.txt` was added on Nov 18 and test-installed on Python 3.12. Still to add: R.
+
+## Greenwald et al. 2024 project: rerun from scratch
+
+The analysis is in Python (scanpy/squidpy); R is not needed. From the repo root:
+
+```bash
+pip install -r requirements.txt                 # adds scanpy, squidpy, gdown
+bash scripts/02_get_authors_inputs.sh           # authors' Inputs.zip (6.1 GB, Google Drive) -> data/authors_inputs/
+INCLUDE_IDHM=1 bash scripts/01_download_data.sh # 13 GBM + 6 IDH-mutant Visium samples, md5-checked -> data/visium/
+python scripts/03_check_load.py                 # load check -> results/sample_summary.csv
+```
+
+Run `02` before `01`: the Zenodo archive for `GBM_zh1019inf` lacks its `tissue_positions` file, and
+`01` takes it from the authors' inputs (if you ran `01` first, run it again after `02`). Nothing
+under `data/` is committed. Step-by-step notes and run times are in [`results/LOG.md`](results/LOG.md).

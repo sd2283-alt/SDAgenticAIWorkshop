@@ -9,3 +9,7 @@ seaborn==0.13.2
 statsmodels==0.15.0
 scikit-learn==1.9.1
 ipykernel==7.4.0
+# Added Nov 30, 2026, for the Greenwald 2024 project (Python route; R not used):
+scanpy==1.12.6
+squidpy==1.8.4
+gdown==6.5.2

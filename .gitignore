@@ -11,3 +11,7 @@ data/
 .RData
 .Rproj.user/
 .ipynb_checkpoints/
+
+# Local run logs
+logs/
+__pycache__/

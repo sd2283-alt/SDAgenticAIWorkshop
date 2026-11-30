@@ -17,10 +17,12 @@ python3 -m pip install --quiet gdown
 unzip -tq "$ZIP"
 
 # See what is inside first; adjust the patterns below if folder names differ.
-unzip -l "$ZIP" | grep -E 'MP/mp_assign_124/|Spatial_coh_zones/|CNA/mal_lev|tissue_positions' | head -40
+unzip -l "$ZIP" | grep -E 'MP/mp_assign_124/|Spatial_coh_zones/|CNA/mal_lev|tissue_positions' | head -40 || true   # head closes the pipe early (SIGPIPE) under pipefail
 
+# Also keep the metaprogram gene lists and the sample list (needed for independent spot labels).
 unzip -o -q "$ZIP" '*MP/mp_assign_124/*' '*Spatial_coh_zones/*' '*CNA/mal_lev.rds' \
-  '*tissue_positions*' '*Summary_tables/*' -x '*/._*' -d "$DEST"
+  '*tissue_positions*' '*Summary_tables/*' '*MP/clean_spatial_gbm_metaprograms_124.rds' \
+  '*general/GBM_samples.txt' -x '*/._*' -d "$DEST"
 
 du -sh "$DEST"
 echo "Extracted to data/authors_inputs/. Delete the zip when happy:  rm $ZIP"
