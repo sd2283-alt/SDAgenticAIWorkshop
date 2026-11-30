@@ -1,0 +1,66 @@
+config,sample,n_spots,n_foci,pct_foci,threshold
+"primary: MES-Hyp top 5%, authors' labels",GBM_MGH258,2212,0,0,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1007inf,1400,0,0,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1007nec,952,21,2.206,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1019T1,1109,48,4.328,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Abulk,2383,314,13.18,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Bbulk,2528,315,12.46,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8812bulk,2049,0,0,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH881T1,2770,106,3.827,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH881_inf,1045,0,0,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916T1,2494,141,5.654,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916bulk,2058,129,6.268,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916inf,882,0,0,1.539
+"primary: MES-Hyp top 5%, authors' labels",GBM_zh1019inf,1481,95,6.415,1.539
+MES-Hyp top 10%,GBM_MGH258,2212,9,0.4069,0.9784
+MES-Hyp top 10%,GBM_ZH1007inf,1400,1,0.07143,0.9784
+MES-Hyp top 10%,GBM_ZH1007nec,952,158,16.6,0.9784
+MES-Hyp top 10%,GBM_ZH1019T1,1109,132,11.9,0.9784
+MES-Hyp top 10%,GBM_ZH8811Abulk,2383,527,22.11,0.9784
+MES-Hyp top 10%,GBM_ZH8811Bbulk,2528,566,22.39,0.9784
+MES-Hyp top 10%,GBM_ZH8812bulk,2049,5,0.244,0.9784
+MES-Hyp top 10%,GBM_ZH881T1,2770,239,8.628,0.9784
+MES-Hyp top 10%,GBM_ZH881_inf,1045,13,1.244,0.9784
+MES-Hyp top 10%,GBM_ZH916T1,2494,240,9.623,0.9784
+MES-Hyp top 10%,GBM_ZH916bulk,2058,293,14.24,0.9784
+MES-Hyp top 10%,GBM_ZH916inf,882,7,0.7937,0.9784
+MES-Hyp top 10%,GBM_zh1019inf,1481,147,9.926,0.9784
+core hypoxia genes top 5%,GBM_MGH258,2212,14,0.6329,2.161
+core hypoxia genes top 5%,GBM_ZH1007inf,1400,2,0.1429,2.161
+core hypoxia genes top 5%,GBM_ZH1007nec,952,26,2.731,2.161
+core hypoxia genes top 5%,GBM_ZH1019T1,1109,37,3.336,2.161
+core hypoxia genes top 5%,GBM_ZH8811Abulk,2383,263,11.04,2.161
+core hypoxia genes top 5%,GBM_ZH8811Bbulk,2528,250,9.889,2.161
+core hypoxia genes top 5%,GBM_ZH8812bulk,2049,3,0.1464,2.161
+core hypoxia genes top 5%,GBM_ZH881T1,2770,176,6.354,2.161
+core hypoxia genes top 5%,GBM_ZH881_inf,1045,5,0.4785,2.161
+core hypoxia genes top 5%,GBM_ZH916T1,2494,187,7.498,2.161
+core hypoxia genes top 5%,GBM_ZH916bulk,2058,116,5.637,2.161
+core hypoxia genes top 5%,GBM_ZH916inf,882,5,0.5669,2.161
+core hypoxia genes top 5%,GBM_zh1019inf,1481,85,5.739,2.161
+independent labels,GBM_MGH258,2212,0,0,1.539
+independent labels,GBM_ZH1007inf,1400,0,0,1.539
+independent labels,GBM_ZH1007nec,952,21,2.206,1.539
+independent labels,GBM_ZH1019T1,1109,48,4.328,1.539
+independent labels,GBM_ZH8811Abulk,2383,314,13.18,1.539
+independent labels,GBM_ZH8811Bbulk,2528,315,12.46,1.539
+independent labels,GBM_ZH8812bulk,2049,0,0,1.539
+independent labels,GBM_ZH881T1,2770,106,3.827,1.539
+independent labels,GBM_ZH881_inf,1045,0,0,1.539
+independent labels,GBM_ZH916T1,2494,141,5.654,1.539
+independent labels,GBM_ZH916bulk,2058,129,6.268,1.539
+independent labels,GBM_ZH916inf,882,0,0,1.539
+independent labels,GBM_zh1019inf,1481,95,6.415,1.539
+malignant spots only (mal_lev >= 0.5),GBM_MGH258,2212,0,0,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH1007inf,1400,0,0,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH1007nec,952,21,2.206,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH1019T1,1109,48,4.328,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Abulk,2383,314,13.18,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Bbulk,2528,315,12.46,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH8812bulk,2049,0,0,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH881T1,2770,106,3.827,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH881_inf,1045,0,0,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH916T1,2494,141,5.654,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH916bulk,2058,129,6.268,1.539
+malignant spots only (mal_lev >= 0.5),GBM_ZH916inf,882,0,0,1.539
+malignant spots only (mal_lev >= 0.5),GBM_zh1019inf,1481,95,6.415,1.539

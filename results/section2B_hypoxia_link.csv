@@ -1,0 +1,13 @@
+metric,sections,n,test,stat,p,median_with,median_without
+zone_own_pct_structured,all 19 sections,19,Spearman vs % foci,0.7012,0.000823,,
+zone_own_pct_structured,GBM only,13,Spearman vs % foci,0.78,0.001662,,
+zone_own_pct_structured,GBM with vs without foci,8 vs 5,Mann-Whitney,40,0.001554,75.45,9.357
+mean_coherence_fig4b_set,all 19 sections,19,Spearman vs % foci,0.5705,0.01074,,
+mean_coherence_fig4b_set,GBM only,13,Spearman vs % foci,0.6161,0.02496,,
+mean_coherence_fig4b_set,GBM with vs without foci,8 vs 5,Mann-Whitney,35,0.02953,0.364,0.1578
+zone_own_pct_structured,all 19 sections,19,Spearman vs median homogeneity (confound check),0.7258,0.0004349,,
+zone_own_pct_structured,GBM only,13,Spearman vs median homogeneity (confound check),0.6374,0.01912,,
+zone_own_pct_structured,IDHm only,6,Spearman vs median homogeneity (confound check),0.759,0.08014,,
+mean_coherence_fig4b_set,all 19 sections,19,Spearman vs median homogeneity (confound check),0.7877,6.225e-05,,
+mean_coherence_fig4b_set,GBM only,13,Spearman vs median homogeneity (confound check),0.7198,0.005536,,
+mean_coherence_fig4b_set,IDHm only,6,Spearman vs median homogeneity (confound check),0.7714,0.0724,,

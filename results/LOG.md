@@ -60,3 +60,54 @@ Deviations, recorded rather than hidden:
 - Malignancy split (4 zone classes) uses the authors' CNA-based `mal_lev`; CNA inference was not redone.
 - Independent labels agree with the authors' on 88.1% of 23,358 shared spots (81.8-92.6% per section);
   lowest for Reactive-Ast (66.8%) and Prolif-Metab (71.7%).
+
+## Step 2: Section 2, extensions (Nov 30, 2026)
+
+| Script | What it does | Wall time |
+|---|---|---|
+| `mpscore.py` (refactor of 05) | Scoring moved to a shared module; `05` reruns to byte-identical `mp_scores.csv.gz` | n/a |
+| `20_hypoxia_distance.py` | 2A: hypoxia scores, foci, distance bins, mixed model, composition | 29 s |
+| `21_gbm_vs_idhm.py` | 2B: identical pipeline on the 6 IDH-mutant sections, group tests, hypoxia link, confound check | 10 s |
+| `22_robustness.py` | Optional: % structured vs. radius set and quantile | 27 s |
+| `23_section2_figures.py` | `figures/section2*.png` (2 layout iterations: annotations moved off the data) | 4 s |
+
+Housekeeping: `coherence.window_coherence` gained an `exclude` option (default unchanged; Section 1
+outputs rerun and identical). All `.csv.gz` outputs are now written with a fixed gzip timestamp so
+reruns are byte-identical.
+
+**2A, hypoxia as a long-range organizer** (unit = section; `section2A_*.csv`)
+- Foci = spots with MES-Hyp score >= 1.539 (95th percentile of all GBM spots). 5 of 13 GBM sections
+  have no focus spot at all (MGH258, ZH1007inf, ZH8812bulk, ZH881_inf, ZH916inf); 8 sections have >= 10
+  and enter the distance analysis.
+- Local coherence with MES-Hyp left out of the average does **not** fall with distance from foci:
+  mixed-model slope +0.039 per mm (95% CI -0.023 to 0.102, p = 0.22, n = 8 sections); near (<= 600 um)
+  0.432 vs far (> 1,500 um) 0.502, Wilcoxon p = 0.58 (n = 7). In the two other focus definitions
+  (top 10%, core hypoxia genes) coherence *rises* with distance (+0.136 and +0.127 per mm, p < 1e-4),
+  driven by a far bin (> 2.5 mm, 4 sections) that is rich in normal-brain programs.
+- % structured falls with distance in the primary setting (-11.2 percentage points per mm, CI -20.6
+  to -1.8, p = 0.019), also with independent labels (-14.0, p = 0.016) and malignant spots only
+  (-13.3, p = 0.006), but not with the top-10% foci (-2.1, p = 0.70) or core hypoxia genes (-4.8,
+  p = 0.34). Zones include MES-Hyp's own coherence, so this outcome is partly circular.
+- Composition near vs. far: more MES-Hyp (21.7 vs 1.5%), MES (8.5 vs 2.4%), less Oligo (2.3 vs 11.7%)
+  and AC (2.9 vs 17.9%); uncorrected Wilcoxon p 0.016-0.031, none significant after BH (p_BH >= 0.109).
+- Verdict: no within-section evidence that hypoxia organizes other states at long range in these 8
+  sections. Hypoxia and organization are linked across sections (2B).
+
+**2B, GBM vs. IDH-mutant** (independent labels both groups; 13 vs 6 sections; `section2B_*.csv`)
+- % structured: median 23.2% (GBM) vs 4.6% (IDHm), Mann-Whitney p = 0.031, rank-biserial r = 0.64.
+- Mean coherence, Fig. 4B set: 0.179 vs 0.125, p = 0.036; all MPs >= 5%: 0.248 vs 0.137, p = 0.058.
+- Both groups are far more organized than shuffled labels (z: 37.5 vs 33.8, p = 0.28).
+- Hypoxia link: % foci vs % structured, Spearman rho = 0.70 (p = 8e-4, 19 sections); GBM sections with
+  foci 75.4% vs without 9.4% structured (p = 0.0016, 8 vs 5); coherence without MES-Hyp also tracks
+  % foci (GBM rho = 0.62, p = 0.025).
+- Confound: label confidence (median homogeneity) is lower in IDHm (0.230 vs 0.306, p = 0.007) and
+  tracks organization within each group (rho 0.64-0.79). Confident labels arise naturally in
+  organized tissue, but noisier labels also lower coherence; the data cannot separate the two.
+  IDHm spots were scored on GBM MPs (the paper's IDHm-specific MPs are not in Inputs.zip).
+- One IDHm section (BWH23O) has hypoxic foci (6.6%) and is the most structured IDHm section
+  (18.5%), consistent with the paper's note on hypoxic IDH-mutant tumors.
+
+**Robustness** (`section2_robustness.csv`): over radius sets {3,5,8}, {5,8,11}, {8,11,15} and
+quantiles 0.3 / 0.4 / 0.5, pooled GBM % structured ranges 27.2-63.5% (it is set mainly by the quantile;
+the paper setting gives 47.6%), per-section ranks stay stable (Spearman 0.82-0.96 vs. the paper
+setting), and GBM > IDHm in all 9 settings (p = 0.017-0.039).

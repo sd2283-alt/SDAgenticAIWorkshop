@@ -40,6 +40,10 @@ python scripts/04_convert_authors_inputs.py     # authors' .rds -> CSV (pure Pyt
 python scripts/05_score_metaprograms.py         # independent MP scores/labels -> results/mp_scores.csv.gz
 python scripts/10_spatial_coherence.py          # Section 1 -> results/section1_*.csv
 python scripts/11_section1_figures.py           # Section 1 figures -> figures/section1*.png
+python scripts/20_hypoxia_distance.py           # Section 2A -> results/section2A_*.csv
+python scripts/21_gbm_vs_idhm.py                # Section 2B -> results/section2B_*.csv
+python scripts/22_robustness.py                 # optional robustness -> results/section2_robustness.csv
+python scripts/23_section2_figures.py           # Section 2 figures -> figures/section2*.png
 ```
 
 Run `02` before `01`: the Zenodo archive for `GBM_zh1019inf` lacks its `tissue_positions` file, and

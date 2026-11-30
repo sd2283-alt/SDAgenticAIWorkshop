@@ -111,7 +111,7 @@ def hop_distances(nb, limit):
     return dijkstra(adjacency(nb), directed=False, unweighted=True, limit=limit)
 
 
-def window_coherence(labels, array_row, array_col, radii=(5, 8, 11), min_n=10, D=None):
+def window_coherence(labels, array_row, array_col, radii=(5, 8, 11), min_n=10, D=None, exclude=()):
     """Per-spot window coherence for each radius.
 
     Window = labelled spots within r hops on the labelled-spot hex graph (authors: iterated
@@ -120,7 +120,8 @@ def window_coherence(labels, array_row, array_col, radii=(5, 8, 11), min_n=10, D
     the whole section (authors use the full-sample neighbour table); one = one_val(n_c);
     zero = expected obs when labels are permuted among the window's spots, neighbours restricted
     to the window. If the program makes up >= 60% of the window, score = min(obs, one)/one.
-    Spot score = mean over programs.
+    Spot score = mean over programs. Programs in `exclude` still count as labels (they shape the
+    neighbourhoods) but are left out of the mean (used in Section 2 to drop MES-Hyp).
     DIFF: zero is computed exactly as mean_internal_degree * (n_c - 1) / (N - 1), the expectation
     the authors estimate with 100 random permutations per window (checked against explicit
     permutations in 10_spatial_coherence.py).
@@ -149,6 +150,7 @@ def window_coherence(labels, array_row, array_col, radii=(5, 8, 11), min_n=10, D
             ab = nC / nW[:, None]
             s = np.where(ab >= 0.6, np.minimum(obs, one) / one, scale_score(obs, zero, one))
         s[nC < min_n] = np.nan
+        s[:, np.isin(progs, list(exclude))] = np.nan
         with np.errstate(all="ignore"):
             out[f"r{r}"] = np.nanmean(np.where(np.isnan(s), np.nan, s), axis=1)
     return pd.DataFrame(out), D

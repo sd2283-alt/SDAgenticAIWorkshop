@@ -273,7 +273,7 @@ mpmean.to_csv(RES / "section1_mp_mean_coherence.csv", index=False, float_format=
 wval.to_csv(RES / "section1_window_validation.csv", index=False, float_format="%.5g")
 mccheck.to_csv(RES / "section1_window_null_check.csv", index=False, float_format="%.4g")
 nullsum.to_csv(RES / "section1_null_comparison.csv", index=False, float_format="%.4g")
-spots.to_csv(RES / "section1_spots.csv.gz", index=False, float_format="%.5g")
+spots.to_csv(RES / "section1_spots.csv.gz", index=False, compression={"method": "gzip", "mtime": 0}, float_format="%.5g")
 
 with pd.option_context("display.width", 200, "display.max_columns", 30, "display.precision", 3):
     print("\nWindow scores vs authors':\n", wval.groupby("radius")[["pearson_r", "median_abs_diff"]].agg(["min", "median"]))
