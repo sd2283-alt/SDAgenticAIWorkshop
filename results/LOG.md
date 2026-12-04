@@ -132,3 +132,24 @@ setting), and GBM > IDHm in all 9 settings (p = 0.017-0.039).
   also read from results files where 10_spatial_coherence.py stored them.
 - End-to-end rerun of scripts 03-30 (data already downloaded): 146 s; all results, figures and the
   report were byte-identical to the previous run.
+
+## Step 4: code simplified (Dec 4, 2026)
+
+The entries above use the old script names. The code now lives in `common.py` and scripts 03-07:
+
+| Old scripts | Now in |
+|---|---|
+| 03, 04, 05 | `03_load_and_label.py` |
+| 10, 11 | `04_section1.py` |
+| 21, 22 | `05_section2_idhm.py` |
+| 20 | `06_section2_distance.py` |
+| 23, 24 | `07_figure_page.py` |
+| `coherence.py`, `mpscore.py`, `visium_io.py` | `common.py` |
+
+- All remaining tables match the old ones to 6 decimals, and the three figures are pixel-identical.
+- Removed outputs that nothing uses, so some files named above no longer exist: `hypoxia_scores`,
+  `mp_label_qc`, `section1_label_confusion`, `section1_program_coherence`, `section1_window_null_check`,
+  `section1_zone_confusion_vs_authors`, `section2A_composition`, `section2A_thresholds`,
+  `section2B_idhm_program_coherence`, `section2_spots_idhm`, and the single-panel figures.
+- Some spots lie exactly on a distance-bin edge (e.g. 300 um), so floating-point rounding decides their
+  bin. Rounding the other way changes the 2A results only slightly (primary slope p = 0.223 instead of 0.219).

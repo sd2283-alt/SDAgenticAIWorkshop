@@ -14,3 +14,4 @@ scanpy==1.12.6
 squidpy==1.8.4
 gdown==6.5.2
 rdata==1.1.0
+nbconvert==7.17.2  # runs the notebook from the command line
