@@ -1,0 +1,7 @@
+zones,labels,n_spots,pct_structured,pct_intermediate,pct_disorganized,pct_st_mal,pct_dis_mal,pct_st_norm,pct_dis_norm,pct_Intermediate,median_section_pct_structured,spot_agreement_with_authors_zones_pct
+ours: own thresholds (13 sections),authors,2.336e+04,47.64,23.55,28.81,44.66,16.14,2.975,12.67,23.55,20.66,94.9
+ours: authors' 26-section thresholds,authors,2.336e+04,51.22,21.55,27.23,,,,,,26.42,99.47
+"authors' final_zones, same 13 sections",authors,2.336e+04,51.11,21.71,27.18,47.84,15.33,3.267,11.85,21.71,26.15,100
+ours: own thresholds (13 sections),independent,2.336e+04,47.52,23.88,28.59,,,,,,23.17,
+"authors' final_zones, all 26 sections",authors,6.019e+04,47.62,24.39,27.99,39.37,22.14,8.254,5.85,24.39,51.08,
+paper text (26 sections),authors,,48,,,39,22,8,6,,,

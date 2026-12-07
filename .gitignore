@@ -1,0 +1,17 @@
+# Never commit data
+data/
+*.h5
+*.h5ad
+*.rds
+*.zip
+*.tar.gz
+
+# R / Jupyter clutter
+.Rhistory
+.RData
+.Rproj.user/
+.ipynb_checkpoints/
+
+# Local run logs
+logs/
+__pycache__/

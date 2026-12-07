@@ -1,0 +1,17 @@
+# Python packages for the BME 6120 Project 4 codespace.
+# .devcontainer/devcontainer.json installs them with: pip install -r requirements.txt
+# Pinned Nov 18, 2026, to the latest releases, and test-installed together on Python 3.12.
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+statsmodels==0.15.0
+scikit-learn==1.9.1
+ipykernel==7.4.0
+# Added Nov 30, 2026, for the Greenwald 2024 project (Python route; R not used):
+scanpy==1.12.6
+squidpy==1.8.4
+gdown==6.5.2
+rdata==1.1.0
+nbconvert==7.17.2  # runs the notebook from the command line

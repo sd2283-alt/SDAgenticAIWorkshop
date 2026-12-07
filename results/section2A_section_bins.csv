@@ -1,0 +1,221 @@
+config,sample,bin,n_spots,mean_dist_um,coh_noHyp,pct_structured
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1007nec,<=300,272,189.84,0.45796,70.588
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1007nec,300-600,317,449.88,0.39131,59.621
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1007nec,600-1000,268,749.51,0.42033,58.209
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1007nec,1000-1500,74,1179.2,0.67371,74.324
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1019T1,<=300,285,186.86,0.44634,43.86
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1019T1,300-600,281,442.88,0.31079,14.591
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1019T1,600-1000,248,773.8,0.24426,0.80645
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1019T1,1000-1500,192,1223,0.16172,0
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH1019T1,1500-2500,55,1708.1,0.04017,23.636
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Abulk,<=300,704,164.81,0.45181,90.057
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Abulk,300-600,402,437.68,0.47353,71.393
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Abulk,600-1000,415,790.86,0.52085,52.771
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Abulk,1000-1500,349,1227.3,0.44195,37.249
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Abulk,1500-2500,199,1736.9,0.28592,2.5126
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Bbulk,<=300,735,163.19,0.49119,93.197
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Bbulk,300-600,412,439.09,0.38047,76.214
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Bbulk,600-1000,435,783.98,0.40764,60.46
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Bbulk,1000-1500,356,1227.9,0.4795,74.157
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH8811Bbulk,1500-2500,275,1828.8,0.67825,53.091
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH881T1,<=300,543,188.02,0.48647,99.448
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH881T1,300-600,753,453.03,0.44957,84.861
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH881T1,600-1000,782,761.31,0.4394,53.325
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH881T1,1000-1500,278,1216,0.57704,81.655
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH881T1,1500-2500,298,1941.2,0.70342,100
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH881T1,>2500,10,2576.7,0.96045,100
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916T1,<=300,271,168.58,0.5442,90.775
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916T1,300-600,213,453.21,0.4698,72.3
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916T1,600-1000,313,797.36,0.39127,55.911
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916T1,1000-1500,312,1242.1,0.47288,62.179
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916T1,1500-2500,750,2027.7,0.73421,89.067
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916T1,>2500,491,2853.4,0.78212,84.521
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916bulk,<=300,413,175.18,0.47122,100
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916bulk,300-600,370,448.15,0.42177,96.486
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916bulk,600-1000,358,787.52,0.51676,80.726
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916bulk,1000-1500,353,1240.6,0.51717,77.904
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916bulk,1500-2500,422,1890,0.60179,83.175
+"primary: MES-Hyp top 5%, authors' labels",GBM_ZH916bulk,>2500,13,2600.7,0.50787,84.615
+"primary: MES-Hyp top 5%, authors' labels",GBM_zh1019inf,<=300,170,179.48,0.41716,38.235
+"primary: MES-Hyp top 5%, authors' labels",GBM_zh1019inf,300-600,228,454.09,0.22883,11.404
+"primary: MES-Hyp top 5%, authors' labels",GBM_zh1019inf,600-1000,299,783.2,0.21148,2.0067
+"primary: MES-Hyp top 5%, authors' labels",GBM_zh1019inf,1000-1500,272,1238.7,0.13949,0
+"primary: MES-Hyp top 5%, authors' labels",GBM_zh1019inf,1500-2500,371,1967.9,0.4064,22.642
+"primary: MES-Hyp top 5%, authors' labels",GBM_zh1019inf,>2500,46,2633.1,0.78034,82.609
+MES-Hyp top 10%,GBM_ZH1007nec,<=300,402,166.32,0.39274,61.443
+MES-Hyp top 10%,GBM_ZH1007nec,300-600,218,436.07,0.38626,55.505
+MES-Hyp top 10%,GBM_ZH1007nec,600-1000,127,761.79,0.49412,60.63
+MES-Hyp top 10%,GBM_ZH1007nec,1000-1500,47,1194,0.80417,100
+MES-Hyp top 10%,GBM_ZH1019T1,<=300,492,181.86,0.33947,23.374
+MES-Hyp top 10%,GBM_ZH1019T1,300-600,384,437.29,0.23969,6.5104
+MES-Hyp top 10%,GBM_ZH1019T1,600-1000,101,666.38,0.19585,0
+MES-Hyp top 10%,GBM_ZH8811Abulk,<=300,709,167.52,0.46215,83.216
+MES-Hyp top 10%,GBM_ZH8811Abulk,300-600,416,437.77,0.48659,61.538
+MES-Hyp top 10%,GBM_ZH8811Abulk,600-1000,372,782.2,0.4745,43.011
+MES-Hyp top 10%,GBM_ZH8811Abulk,1000-1500,262,1219.8,0.39919,23.282
+MES-Hyp top 10%,GBM_ZH8811Abulk,1500-2500,97,1705.3,0.29236,4.1237
+MES-Hyp top 10%,GBM_ZH8811Bbulk,<=300,761,165.58,0.47652,86.991
+MES-Hyp top 10%,GBM_ZH8811Bbulk,300-600,437,432,0.36802,69.794
+MES-Hyp top 10%,GBM_ZH8811Bbulk,600-1000,352,779.58,0.42008,69.318
+MES-Hyp top 10%,GBM_ZH8811Bbulk,1000-1500,257,1219.5,0.5334,63.424
+MES-Hyp top 10%,GBM_ZH8811Bbulk,1500-2500,155,1746.1,0.72961,36.129
+MES-Hyp top 10%,GBM_ZH881T1,<=300,1044,180.86,0.44293,82.95
+MES-Hyp top 10%,GBM_ZH881T1,300-600,729,430.72,0.42172,71.605
+MES-Hyp top 10%,GBM_ZH881T1,600-1000,333,734.44,0.55055,59.459
+MES-Hyp top 10%,GBM_ZH881T1,1000-1500,185,1250.7,0.77951,100
+MES-Hyp top 10%,GBM_ZH881T1,1500-2500,240,1884.5,0.69577,100
+MES-Hyp top 10%,GBM_ZH881_inf,<=300,297,202.04,0.20307,0
+MES-Hyp top 10%,GBM_ZH881_inf,300-600,389,442.07,0.25797,7.7121
+MES-Hyp top 10%,GBM_ZH881_inf,600-1000,235,761.99,0.34641,17.872
+MES-Hyp top 10%,GBM_ZH881_inf,1000-1500,105,1203.2,0.50249,31.429
+MES-Hyp top 10%,GBM_ZH881_inf,1500-2500,5,1629.8,0.34548,0
+MES-Hyp top 10%,GBM_ZH916T1,<=300,391,176.62,0.52505,79.795
+MES-Hyp top 10%,GBM_ZH916T1,300-600,399,450.65,0.43028,63.158
+MES-Hyp top 10%,GBM_ZH916T1,600-1000,427,778.53,0.52353,70.726
+MES-Hyp top 10%,GBM_ZH916T1,1000-1500,339,1261.9,0.73442,83.186
+MES-Hyp top 10%,GBM_ZH916T1,1500-2500,583,1947.6,0.78683,88.851
+MES-Hyp top 10%,GBM_ZH916T1,>2500,112,2677.3,0.86106,83.929
+MES-Hyp top 10%,GBM_ZH916bulk,<=300,414,173.98,0.45841,100
+MES-Hyp top 10%,GBM_ZH916bulk,300-600,323,442.54,0.46072,92.26
+MES-Hyp top 10%,GBM_ZH916bulk,600-1000,337,784.69,0.52421,78.932
+MES-Hyp top 10%,GBM_ZH916bulk,1000-1500,315,1244.4,0.49326,76.508
+MES-Hyp top 10%,GBM_ZH916bulk,1500-2500,370,1867.3,0.61201,82.973
+MES-Hyp top 10%,GBM_ZH916bulk,>2500,6,2552.2,0.27084,100
+MES-Hyp top 10%,GBM_zh1019inf,<=300,217,186.19,0.34005,21.659
+MES-Hyp top 10%,GBM_zh1019inf,300-600,301,456.36,0.22894,6.9767
+MES-Hyp top 10%,GBM_zh1019inf,600-1000,439,797.82,0.26501,4.7836
+MES-Hyp top 10%,GBM_zh1019inf,1000-1500,314,1209.5,0.29758,20.701
+MES-Hyp top 10%,GBM_zh1019inf,1500-2500,63,1622.4,0.54212,53.968
+core hypoxia genes top 5%,GBM_MGH258,<=300,432,209.04,0.13633,0
+core hypoxia genes top 5%,GBM_MGH258,300-600,749,442.7,0.14502,0
+core hypoxia genes top 5%,GBM_MGH258,600-1000,582,768.43,0.15491,0
+core hypoxia genes top 5%,GBM_MGH258,1000-1500,374,1220,0.26782,6.1497
+core hypoxia genes top 5%,GBM_MGH258,1500-2500,61,1624.4,0.17034,0
+core hypoxia genes top 5%,GBM_ZH1007nec,<=300,259,185.09,0.42648,62.548
+core hypoxia genes top 5%,GBM_ZH1007nec,300-600,214,449.32,0.33109,55.607
+core hypoxia genes top 5%,GBM_ZH1007nec,600-1000,271,786.31,0.40082,57.565
+core hypoxia genes top 5%,GBM_ZH1007nec,1000-1500,163,1203.9,0.63256,81.595
+core hypoxia genes top 5%,GBM_ZH1007nec,1500-2500,19,1616.3,0.8316,100
+core hypoxia genes top 5%,GBM_ZH1019T1,<=300,287,189.43,0.38726,46.341
+core hypoxia genes top 5%,GBM_ZH1019T1,300-600,393,450.58,0.31241,13.995
+core hypoxia genes top 5%,GBM_ZH1019T1,600-1000,325,751.07,0.23693,0.92308
+core hypoxia genes top 5%,GBM_ZH1019T1,1000-1500,67,1144,0.11834,0
+core hypoxia genes top 5%,GBM_ZH8811Abulk,<=300,812,160.44,0.46391,89.163
+core hypoxia genes top 5%,GBM_ZH8811Abulk,300-600,442,444.67,0.43053,66.968
+core hypoxia genes top 5%,GBM_ZH8811Abulk,600-1000,483,782.81,0.43204,52.174
+core hypoxia genes top 5%,GBM_ZH8811Abulk,1000-1500,287,1228.5,0.42418,16.725
+core hypoxia genes top 5%,GBM_ZH8811Abulk,1500-2500,96,1667.5,0.68998,10.417
+core hypoxia genes top 5%,GBM_ZH8811Bbulk,<=300,890,161.74,0.51381,92.36
+core hypoxia genes top 5%,GBM_ZH8811Bbulk,300-600,434,437.98,0.37903,77.88
+core hypoxia genes top 5%,GBM_ZH8811Bbulk,600-1000,402,784.36,0.37872,63.184
+core hypoxia genes top 5%,GBM_ZH8811Bbulk,1000-1500,313,1226.2,0.47378,68.371
+core hypoxia genes top 5%,GBM_ZH8811Bbulk,1500-2500,239,1843.6,0.70546,45.188
+core hypoxia genes top 5%,GBM_ZH881T1,<=300,882,185.69,0.46594,89.569
+core hypoxia genes top 5%,GBM_ZH881T1,300-600,901,441.21,0.43976,77.691
+core hypoxia genes top 5%,GBM_ZH881T1,600-1000,537,729.61,0.54086,56.238
+core hypoxia genes top 5%,GBM_ZH881T1,1000-1500,167,1244.4,0.74769,100
+core hypoxia genes top 5%,GBM_ZH881T1,1500-2500,107,1773.3,0.66157,100
+core hypoxia genes top 5%,GBM_ZH916T1,<=300,456,175.22,0.49542,71.93
+core hypoxia genes top 5%,GBM_ZH916T1,300-600,399,450.97,0.42321,62.155
+core hypoxia genes top 5%,GBM_ZH916T1,600-1000,437,774.13,0.5106,71.854
+core hypoxia genes top 5%,GBM_ZH916T1,1000-1500,251,1249.1,0.81439,95.219
+core hypoxia genes top 5%,GBM_ZH916T1,1500-2500,571,1975.7,0.80933,95.972
+core hypoxia genes top 5%,GBM_ZH916T1,>2500,190,2754.3,0.72794,72.105
+core hypoxia genes top 5%,GBM_ZH916bulk,<=300,482,167.51,0.4814,100
+core hypoxia genes top 5%,GBM_ZH916bulk,300-600,381,441.92,0.44757,96.325
+core hypoxia genes top 5%,GBM_ZH916bulk,600-1000,347,782.96,0.52284,78.386
+core hypoxia genes top 5%,GBM_ZH916bulk,1000-1500,321,1244.4,0.48831,79.128
+core hypoxia genes top 5%,GBM_ZH916bulk,1500-2500,396,1892.8,0.60272,80.556
+core hypoxia genes top 5%,GBM_ZH916bulk,>2500,15,2621.2,0.64739,100
+core hypoxia genes top 5%,GBM_zh1019inf,<=300,199,176.03,0.41407,39.196
+core hypoxia genes top 5%,GBM_zh1019inf,300-600,232,451.57,0.22535,9.9138
+core hypoxia genes top 5%,GBM_zh1019inf,600-1000,307,778.45,0.20906,1.3029
+core hypoxia genes top 5%,GBM_zh1019inf,1000-1500,275,1232.7,0.12625,0.72727
+core hypoxia genes top 5%,GBM_zh1019inf,1500-2500,367,1939.1,0.45952,28.61
+core hypoxia genes top 5%,GBM_zh1019inf,>2500,16,2592.9,0.79872,93.75
+independent labels,GBM_ZH1007nec,<=300,272,189.84,0.51172,48.162
+independent labels,GBM_ZH1007nec,300-600,317,449.88,0.41199,57.413
+independent labels,GBM_ZH1007nec,600-1000,268,749.51,0.44006,67.164
+independent labels,GBM_ZH1007nec,1000-1500,74,1179.2,0.6672,97.297
+independent labels,GBM_ZH1019T1,<=300,285,186.86,0.43523,53.333
+independent labels,GBM_ZH1019T1,300-600,281,442.88,0.30634,20.641
+independent labels,GBM_ZH1019T1,600-1000,248,773.8,0.24028,2.0161
+independent labels,GBM_ZH1019T1,1000-1500,192,1223,0.17767,0
+independent labels,GBM_ZH1019T1,1500-2500,55,1708.1,0.11425,1.8182
+independent labels,GBM_ZH8811Abulk,<=300,704,164.81,0.4666,91.193
+independent labels,GBM_ZH8811Abulk,300-600,402,437.68,0.5076,80.1
+independent labels,GBM_ZH8811Abulk,600-1000,415,790.86,0.5779,74.699
+independent labels,GBM_ZH8811Abulk,1000-1500,349,1227.3,0.49314,57.593
+independent labels,GBM_ZH8811Abulk,1500-2500,199,1736.9,0.30663,2.5126
+independent labels,GBM_ZH8811Bbulk,<=300,735,163.19,0.452,92.245
+independent labels,GBM_ZH8811Bbulk,300-600,412,439.09,0.37664,76.456
+independent labels,GBM_ZH8811Bbulk,600-1000,435,783.98,0.4508,69.885
+independent labels,GBM_ZH8811Bbulk,1000-1500,356,1227.9,0.54761,81.742
+independent labels,GBM_ZH8811Bbulk,1500-2500,275,1828.8,0.72324,76
+independent labels,GBM_ZH881T1,<=300,543,188.02,0.49229,97.974
+independent labels,GBM_ZH881T1,300-600,753,453.03,0.44927,75.033
+independent labels,GBM_ZH881T1,600-1000,782,761.31,0.43643,51.535
+independent labels,GBM_ZH881T1,1000-1500,278,1216,0.61023,82.734
+independent labels,GBM_ZH881T1,1500-2500,298,1941.2,0.67648,100
+independent labels,GBM_ZH881T1,>2500,10,2576.7,0.97832,100
+independent labels,GBM_ZH916T1,<=300,271,168.58,0.51909,85.24
+independent labels,GBM_ZH916T1,300-600,215,452.88,0.44678,70.698
+independent labels,GBM_ZH916T1,600-1000,313,797.36,0.3801,42.173
+independent labels,GBM_ZH916T1,1000-1500,313,1241.8,0.46039,51.118
+independent labels,GBM_ZH916T1,1500-2500,750,2027.7,0.73531,89.2
+independent labels,GBM_ZH916T1,>2500,491,2853.4,0.76839,83.707
+independent labels,GBM_ZH916bulk,<=300,413,175.18,0.47873,100
+independent labels,GBM_ZH916bulk,300-600,370,448.15,0.46253,97.838
+independent labels,GBM_ZH916bulk,600-1000,358,787.52,0.54615,84.916
+independent labels,GBM_ZH916bulk,1000-1500,353,1240.6,0.47627,59.207
+independent labels,GBM_ZH916bulk,1500-2500,422,1890,0.51326,54.265
+independent labels,GBM_ZH916bulk,>2500,13,2600.7,0.61102,69.231
+independent labels,GBM_zh1019inf,<=300,170,179.48,0.43228,54.706
+independent labels,GBM_zh1019inf,300-600,228,454.09,0.25064,12.281
+independent labels,GBM_zh1019inf,600-1000,299,783.2,0.21232,0.6689
+independent labels,GBM_zh1019inf,1000-1500,272,1238.7,0.15548,0
+independent labels,GBM_zh1019inf,1500-2500,371,1967.9,0.39177,5.1213
+independent labels,GBM_zh1019inf,>2500,46,2633.1,0.5763,2.1739
+malignant spots only (mal_lev >= 0.5),GBM_ZH1007nec,<=300,271,189.44,0.45703,70.48
+malignant spots only (mal_lev >= 0.5),GBM_ZH1007nec,300-600,317,449.88,0.39131,59.621
+malignant spots only (mal_lev >= 0.5),GBM_ZH1007nec,600-1000,268,749.51,0.42033,58.209
+malignant spots only (mal_lev >= 0.5),GBM_ZH1007nec,1000-1500,73,1180.1,0.6696,73.973
+malignant spots only (mal_lev >= 0.5),GBM_ZH1019T1,<=300,284,186.59,0.44623,44.014
+malignant spots only (mal_lev >= 0.5),GBM_ZH1019T1,300-600,281,442.88,0.31079,14.591
+malignant spots only (mal_lev >= 0.5),GBM_ZH1019T1,600-1000,248,773.8,0.24426,0.80645
+malignant spots only (mal_lev >= 0.5),GBM_ZH1019T1,1000-1500,192,1223,0.16172,0
+malignant spots only (mal_lev >= 0.5),GBM_ZH1019T1,1500-2500,55,1708.1,0.04017,23.636
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Abulk,<=300,611,164.94,0.43547,89.853
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Abulk,300-600,348,436.87,0.4534,68.966
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Abulk,600-1000,342,792.17,0.50219,46.491
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Abulk,1000-1500,278,1233.3,0.4339,34.892
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Abulk,1500-2500,149,1746.7,0.26413,1.3423
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Bbulk,<=300,620,163.03,0.4945,93.226
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Bbulk,300-600,342,440.87,0.38175,75.439
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Bbulk,600-1000,370,786.32,0.40553,62.703
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Bbulk,1000-1500,310,1230.5,0.47982,75.484
+malignant spots only (mal_lev >= 0.5),GBM_ZH8811Bbulk,1500-2500,268,1831.3,0.67758,52.239
+malignant spots only (mal_lev >= 0.5),GBM_ZH881T1,<=300,370,187.61,0.48653,99.189
+malignant spots only (mal_lev >= 0.5),GBM_ZH881T1,300-600,488,450.44,0.43159,83.197
+malignant spots only (mal_lev >= 0.5),GBM_ZH881T1,600-1000,462,759.67,0.41257,45.887
+malignant spots only (mal_lev >= 0.5),GBM_ZH881T1,1000-1500,179,1212.2,0.57377,76.536
+malignant spots only (mal_lev >= 0.5),GBM_ZH881T1,1500-2500,146,1983.7,0.65662,100
+malignant spots only (mal_lev >= 0.5),GBM_ZH881T1,>2500,9,2579.5,0.96694,100
+malignant spots only (mal_lev >= 0.5),GBM_ZH916T1,<=300,264,166.63,0.54396,90.53
+malignant spots only (mal_lev >= 0.5),GBM_ZH916T1,300-600,194,454.34,0.45873,70.619
+malignant spots only (mal_lev >= 0.5),GBM_ZH916T1,600-1000,288,799.6,0.39697,56.25
+malignant spots only (mal_lev >= 0.5),GBM_ZH916T1,1000-1500,296,1242.4,0.47669,62.162
+malignant spots only (mal_lev >= 0.5),GBM_ZH916T1,1500-2500,681,2022.8,0.73595,88.693
+malignant spots only (mal_lev >= 0.5),GBM_ZH916T1,>2500,413,2834.1,0.75903,82.567
+malignant spots only (mal_lev >= 0.5),GBM_ZH916bulk,<=300,361,174.79,0.47466,100
+malignant spots only (mal_lev >= 0.5),GBM_ZH916bulk,300-600,332,446.25,0.42792,97.289
+malignant spots only (mal_lev >= 0.5),GBM_ZH916bulk,600-1000,278,780.87,0.55872,87.41
+malignant spots only (mal_lev >= 0.5),GBM_ZH916bulk,1000-1500,159,1195.5,0.55484,77.358
+malignant spots only (mal_lev >= 0.5),GBM_ZH916bulk,1500-2500,109,1878.3,0.56128,68.807
+malignant spots only (mal_lev >= 0.5),GBM_ZH916bulk,>2500,11,2602.8,0.55432,90.909
+malignant spots only (mal_lev >= 0.5),GBM_zh1019inf,<=300,165,179.45,0.41964,38.182
+malignant spots only (mal_lev >= 0.5),GBM_zh1019inf,300-600,224,452.82,0.22716,11.161
+malignant spots only (mal_lev >= 0.5),GBM_zh1019inf,600-1000,286,782.51,0.21091,2.0979
+malignant spots only (mal_lev >= 0.5),GBM_zh1019inf,1000-1500,239,1225.2,0.14967,0
+malignant spots only (mal_lev >= 0.5),GBM_zh1019inf,1500-2500,228,1909.6,0.32525,10.965
+malignant spots only (mal_lev >= 0.5),GBM_zh1019inf,>2500,12,2632.9,0.8552,66.667

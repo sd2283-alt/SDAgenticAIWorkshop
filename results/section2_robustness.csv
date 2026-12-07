@@ -1,0 +1,10 @@
+radii,quantile,paper_setting,gbm_pooled_pct_structured_authors_labels,gbm_median_pct_structured_indep,idhm_median_pct_structured_indep,gbm_vs_idhm_U,gbm_vs_idhm_p,spearman_sections_vs_paper_setting
+3/5/8,0.3,False,48.93,29.13,7.303,63,0.03921,0.9451
+3/5/8,0.4,False,38.32,20.56,2.36,65,0.02526,0.9505
+3/5/8,0.5,False,27.19,14.52,0,66,0.01903,0.9341
+5/8/11,0.3,False,59.64,49.59,8.87,65,0.02506,0.9121
+5/8/11,0.4,True,47.64,23.17,4.584,64,0.03135,1
+5/8/11,0.5,False,34.74,8.927,0.3688,66.5,0.01738,0.9271
+8/11/15,0.3,False,63.49,52.03,7.953,66,0.0199,0.8242
+8/11/15,0.4,False,52.4,16.23,3.674,65,0.02506,0.956
+8/11/15,0.5,False,38.4,13.21,0.5796,66,0.0199,0.9231
